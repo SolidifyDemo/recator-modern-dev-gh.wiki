@@ -1,6 +1,9 @@
 ## Introduction
 Welcome to our sample wiki page! In this article, we will be discussing Markdown and how it can be used to create beautiful and functional wiki pages.
 
+![image](https://user-images.githubusercontent.com/20904922/224010514-0b20bbe6-be6a-4c37-aaf5-2ee2f789ec91.png)
+
+
 ## What is Markdown?
 Markdown is a lightweight markup language that allows you to write text using simple syntax. It was created by John Gruber in 2004 and has since become a popular choice for writing documentation, blogs, and even books.
 
